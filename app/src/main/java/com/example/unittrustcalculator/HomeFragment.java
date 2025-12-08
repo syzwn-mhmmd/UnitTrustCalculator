@@ -63,17 +63,12 @@ public class HomeFragment extends Fragment {
             return;
         }
 
-        // CALCULATION LOGIC (From Assignment)
-        // Monthly Dividend = (Rate / 12) x Invested Fund
-        // Note: Rate is percent, so divide by 100.
-        // If user enters 5.0, it means 0.05
-
+        // CALCULATION LOGIC
         double rateDecimal = rate / 100.0;
         double monthlyDividend = (rateDecimal / 12.0) * amount;
         double totalDividend = monthlyDividend * months;
 
         // Display Result (2 decimal places)
-        // String.format("%.2f", value) rounds to 2 decimals
         tvResult.setText("Total Dividend: RM " + String.format("%.2f", totalDividend));
     }
 }
